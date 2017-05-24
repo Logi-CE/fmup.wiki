@@ -141,4 +141,4 @@ Methods             9.7%      Statements        4.8%
 A partir de la 7.0.0
 --------------------
 
-Le framework est devenu opensource et est suivi par scrutinizer pour la CI. les informations sont donc librement accessibles vi [Scrutinizer|https://scrutinizer-ci.com/g/Logi-CE/fmup/?branch=master]
+Le framework est devenu opensource et est suivi par scrutinizer pour la CI. les informations sont donc librement accessibles vi [Scrutinizer](https://scrutinizer-ci.com/g/Logi-CE/fmup/?branch=master)
