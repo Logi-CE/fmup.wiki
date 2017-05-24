@@ -9,7 +9,7 @@ De part ce constat, FMUP nait pour rectifier le tir.
 Overview
 ========
 
-[img[dispatch.png]]
+![Dispatch](http://logi-ce.github.io/fmup/dispatch.png)
 
 Lorsque le navigateur envoie une requete, celle ci passe par les étapes suivantes :
 
