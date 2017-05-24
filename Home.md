@@ -17,7 +17,7 @@ Lorsque le navigateur envoie une requete, celle ci passe par les étapes suivant
 * Le Bootstrap est appelé et l'objet Request est passé en parametre de celui ci.
 * Cet objet Request passe dans la boucle de [[PreDispatch|PreDispatch / PostDispatch]]
 * Puis elle passe dans la boucle de [[Routing]]
-*Si la requete match avec une regle de routing, la boucle s'arrete et l'on va instancier le bon controlleur. Dans le cas contraire, l'on passe par le fallback de FMU qui va essayer de trouver le controlleur/action dans le dossier application. En cas d'echec, la page 404 est appelée selon la règle FMU.
+* Si la requete match avec une regle de routing, la boucle s'arrete et l'on va instancier le bon controlleur. Dans le cas contraire, l'on passe par le fallback de FMU qui va essayer de trouver le controlleur/action dans le dossier application. En cas d'echec, la page 404 est appelée selon la règle FMU.
 * Le controlleur est instancié
 * sa methode `preFiltre` est appelée
 * puis la methode de l'action est appelée (suffixé par Action dans le cas d'un `FMUP\Controller`)
