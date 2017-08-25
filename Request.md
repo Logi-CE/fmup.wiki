@@ -10,7 +10,7 @@ Concretement, cela permet de recuperer les GET/POST etc sans utiliser la supergl
 
 Grace a ce composant, il sera ainsi possible de determiner si l'utilisateur a fait une requete Ajax, un post, un upload de fichier, son navigateur, s'il possede tel ou tel composant, ses langues etc...
 
-Json (depuis 6.17.0)
+Json (depuis 6.17.0/7.7.0)
 --------------------
 
 Le composant `Request\Json` implemente l'analyse d'une requete HTTP dont le corps est en Json et donc l'entete `Content-Type: application/json` a été precisée.
@@ -27,7 +27,7 @@ Dans un controlleur, il est possible d'heriter du controlleur `\FMUP\Controller`
 
 Dans les autres cas, il est possible de faire un `new \FMUP\Request\Http()` afin de beneficier de ses fonctionnalitées.
 
-Depuis la 6.17.0, il est possible d'appeler la factory `\FMUP\Request\Factory::get` pour reccuperer la bonne instance en fonction de la requete qui a été envoyée.
+Depuis la 6.17.0/7.7.0, il est possible d'appeler la factory `\FMUP\Request\Factory::get` pour reccuperer la bonne instance en fonction de la requete qui a été envoyée.
 
 ```
 CETTE PRATIQUE N'EST PAS DU TOUT CONSEILLEE ! La requete devrait toujours n'être accessible que depuis un controlleur ou a un niveau supérieur (Route/Routing/Post-Traitement....).​
